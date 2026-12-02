@@ -1,8 +1,7 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Stuart Matthew A | **Reg. No.:** | 26012784|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
 
 ---## AIM
 
